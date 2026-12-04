@@ -4,7 +4,7 @@ ruby "~> 3.3.4"
 
 gem 'html-proofer', '~> 5.2.3'
 gem 'nokogiri', '~> 1.19.7'
-gem 'crass', '~> 1.0.8'
+gem 'crass', '~> 1.0.9'
 gem "webrick", "~> 1.9"
 
 # Cf. https://pages.github.com/versions.json
