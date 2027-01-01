@@ -2,7 +2,7 @@ source 'https://rubygems.org'
 
 ruby "~> 3.3.4"
 
-gem 'html-proofer', '~> 5.2.3'
+gem 'html-proofer', '~> 5.2.4'
 gem 'nokogiri', '~> 1.19.8'
 gem 'crass', '~> 1.0.10'
 gem "webrick", "~> 1.9"
